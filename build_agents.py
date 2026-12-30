@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SDE_URL = "https://www.fuzzwork.co.uk/dump/latest/csv/"
-USER_AGENT = "EVE-Agent-Finder/1.0 (GitHub Pages build; github.com/markussauck-hub/eve-agent-finder)"
+USER_AGENT = "EVE-Agent-Finder/1.0 (GitHub Pages build; github.com/markussauck-hub/eveagentfinder)"
 csv.field_size_limit(min(sys.maxsize, 2**31 - 1))
 
 

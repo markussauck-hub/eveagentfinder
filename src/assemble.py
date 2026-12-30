@@ -62,7 +62,7 @@ sso = re.sub(r"<li>Berechtigung: .*?</li>",
              "und nichts kann verändert werden – CCP zeigt dir die Liste vor der Bestätigung an.</li>", sso)
 sso = re.sub(r"Token und Skills bleiben im", "Token, Skills und Standings bleiben im", sso)
 sso = re.sub(r'(<a href="https://github.com/markussauck-hub/eve-invention-helper/blob/main/index.html"[^>]*>Invention Helper</a>)',
-             r'\1 · <a href="https://github.com/markussauck-hub/eve-agent-finder/blob/main/index.html" target="_blank" rel="noopener">Agent Finder</a>', sso)
+             r'\1 · <a href="https://github.com/markussauck-hub/eveagentfinder/blob/main/index.html" target="_blank" rel="noopener">Agent Finder</a>', sso)
 sso = re.sub(r'<div class="foot">Der Login ist freiwillig.*?</div>',
              '<div class="foot">Ohne Login funktioniert die Suche trotzdem – System dann von Hand eintippen. Standings und Freischalt-Plan brauchen den Login.</div>', sso)
 sso = re.sub(r'title="Optional: Skills deines Charakters automatisch übernehmen \(nur Lesezugriff auf Skills\)"',

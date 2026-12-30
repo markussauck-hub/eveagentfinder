@@ -1,7 +1,7 @@
 """Prüft die veröffentlichte Seite ohne Login: lädt fehlerfrei, agents.json ist da,
 Suche ab Jita liefert Agenten mit Sprungzahlen.
 
-    python tests/live_check.py https://markussauck-hub.github.io/eve-agent-finder/
+    python tests/live_check.py https://markussauck-hub.github.io/eveagentfinder/
 """
 import sys
 from playwright.sync_api import sync_playwright

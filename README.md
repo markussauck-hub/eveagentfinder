@@ -5,7 +5,7 @@ Agenten finden wie in der Agency – nur bequemer. Teil der LincolnSoft-Tools ne
 [Invention Helper](https://markussauck-hub.github.io/eve-invention-helper/) und
 [Asset Radar](https://markussauck-hub.github.io/eve-asset-radar/).
 
-**Live:** https://markussauck-hub.github.io/eve-agent-finder/
+**Live:** https://markussauck-hub.github.io/eveagentfinder/
 
 ## Was es kann
 - **Sprünge ab deinem System** (eintippen oder per Login übernehmen), wahlweise nur über Highsec.
