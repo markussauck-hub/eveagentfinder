@@ -32,6 +32,7 @@ header = between("<header>", "</header>", incl_end=True)
 header = re.sub(r"<h1>.*?</h1>", "<h1>EVE AGENT FINDER</h1>", header)
 header = re.sub(r'<div class="subtitle" id="hublist"></div>', '<div class="subtitle">Agenten · Sprünge · Standings</div>', header)
 header = re.sub(r'\s*<a class="btn-ghost" id="to-radar".*?</a>', "", header, flags=re.S)
+header = re.sub(r'\s*<a class="btn-ghost" id="to-af".*?</a>', "", header, flags=re.S)
 header = re.sub(r'<a class="btn-ghost" id="to-tool".*?</a>',
                 '<a class="btn-ghost" id="to-pc" href="https://markussauck-hub.github.io/eve-price-checker/" title="Zum EVE Price Checker"><span class="arrow">⇄</span>PRICE CHECKER</a>\n'
                 '        <a class="btn-ghost" id="to-ih" href="https://markussauck-hub.github.io/eve-invention-helper/" title="Zum EVE Invention Helper"><span class="arrow">⇄</span>INVENTION HELPER</a>\n'
