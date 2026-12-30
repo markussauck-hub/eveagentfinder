@@ -1,0 +1,81 @@
+  <main class="finder">
+    <section class="card" id="filters">
+      <div class="frow">
+        <label class="k" for="sys">Start-System</label>
+        <input id="sys" list="sys-list" type="search" placeholder="z. B. Jita" autocomplete="off" spellcheck="false">
+        <datalist id="sys-list"></datalist>
+        <button class="btn-ghost" id="here" type="button" title="Aktuelles System deines Charakters übernehmen (EVE-Login)">📍 MEIN SYSTEM</button>
+        <label class="chk" title="Sprünge nur über Highsec-Systeme (0.5 und höher) zählen"><input type="checkbox" id="hs"> nur Highsec-Route</label>
+        <label class="k" for="maxj">max.</label>
+        <select id="maxj"><option value="5">5 Sprünge</option><option value="10" selected>10 Sprünge</option><option value="20">20 Sprünge</option><option value="40">40 Sprünge</option><option value="999">alle</option></select>
+        <span class="grow"></span>
+        <input id="q" type="search" placeholder="Agent, Corp, System, Region …" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="frow">
+        <span class="k">Level</span>
+        <div class="chips" id="lv"></div>
+        <span class="k">Art</span>
+        <div class="chips" id="cat"></div>
+        <label class="chk"><input type="checkbox" id="loconly"> nur Locator</label>
+      </div>
+      <div class="frow">
+        <label class="k" for="fac">Fraktion</label>
+        <select id="fac"><option value="">alle</option></select>
+        <label class="k" for="secf">Sicherheit</label>
+        <select id="secf"><option value="">alle</option><option value="high">Highsec</option><option value="low">Lowsec</option><option value="null">Nullsec</option></select>
+        <label class="k" for="where">Ort</label>
+        <select id="where"><option value="">alle</option><option value="station">in Station</option><option value="space">im Weltraum</option></select>
+        <label class="chk" title="Storyline-, Event-, Tutorial- und Sonder-Agenten mit anzeigen"><input type="checkbox" id="special"> Sonder-Agenten</label>
+        <label class="chk" title="Nur Agenten, die du mit deinen Standings schon nutzen kannst (EVE-Login)"><input type="checkbox" id="usable"> nur nutzbare</label>
+        <label class="chk"><input type="checkbox" id="favonly"> nur ★ Favoriten</label>
+      </div>
+    </section>
+
+    <div class="cols">
+      <section class="card" id="results">
+        <div class="rhead">
+          <h3>Agenten</h3>
+          <span class="small" id="rcount"></span>
+        </div>
+        <div class="tbl-scroll">
+          <table id="at">
+            <thead><tr>
+              <th class="nosort" aria-label="Favorit"></th>
+              <th data-k="name">Agent</th>
+              <th data-k="lvl">Lvl</th>
+              <th data-k="corp" class="hide-s">Corp · Fraktion</th>
+              <th data-k="sys" class="loc">Ort</th>
+              <th data-k="jumps">Sprünge</th>
+              <th data-k="access">Zugang</th>
+              <th class="nosort hide-s"></th>
+            </tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="more" id="more"></div>
+      </section>
+
+      <aside class="side">
+        <section class="card" id="plan">
+          <h3>Nächsten Agenten freischalten</h3>
+          <div class="frow">
+            <label class="k" for="plv">Ziel</label>
+            <select id="plv"><option value="2">Level 2</option><option value="3">Level 3</option><option value="4" selected>Level 4</option><option value="5">Level 5</option></select>
+            <select id="pcat"><option value="">jede Art</option></select>
+          </div>
+          <div id="plan-body" class="small">Lade Daten …</div>
+        </section>
+
+        <section class="card" id="facs">
+          <h3>Deine Fraktionen</h3>
+          <div id="facs-body" class="small"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <span class="dot" id="dot">●</span>
+    <span id="status">Lade …</span>
+    <span class="credit">Daten: <a href="https://www.fuzzwork.co.uk/dump/" target="_blank" rel="noopener">Fuzzwork SDE</a>, <a href="https://esi.evetech.net/" target="_blank" rel="noopener">EVE ESI</a> · Standing-Regeln nach <a href="https://wiki.eveuniversity.org/Standings" target="_blank" rel="noopener">EVE University</a> · EVE Online © CCP hf.</span>
+  </footer>
